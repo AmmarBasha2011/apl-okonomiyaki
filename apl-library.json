@@ -1,20 +1,20 @@
 {
-  "name": "okonomiyaki",
-  "package": "okonomiyaki",
-  "version": "1.0.0",
-  "title": "مكتبة okonomiyaki — مكتبة okonomiyaki للغة APL للغة APL",
-  "description": "مكتبة okonomiyaki للغة APL. كلمات عربية للغة APL تلف حزمة okonomiyaki.",
-  "entry": "okonomiyaki_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "okonomiyaki"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "okonomiyaki"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-okonomiyaki"
+ "name": "okonomiyaki",
+ "package": "okonomiyaki",
+ "version": "1.0.0",
+ "title": "مكتبة okonomiyaki للغة APL",
+ "description": "مكتبة okonomiyaki للغة APL. كلمات عربية للغة APL تلف حزمة okonomiyaki.",
+ "entry": "okonomiyaki_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "okonomiyaki"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "okonomiyaki"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-okonomiyaki"
 }
